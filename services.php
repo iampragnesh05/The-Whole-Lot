@@ -1,7 +1,7 @@
 <?php
 $page = 'services';
 $pageTitle = 'Services';
-$pageDescription = 'Brand and business strategy, integrated marketing, communications, digital experiences, research and founder support from The Whole Lot.';
+$pageDescription = 'Brand and business strategy, integrated marketing, communications, digital experiences, research and founder support from Whole Lot Media.';
 $pagePath = '/services';
 ?>
 <!doctype html>
@@ -25,7 +25,7 @@ $pagePath = '/services';
     <div class="container" style="position: relative; height: 100%;">
       <div class="services-hero-panel" data-reveal>
         <span class="eyebrow on-dark">SERVICES</span>
-        <h1 class="display" style="font-size: clamp(2.6rem, 5.5vw, 5.2rem);">
+        <h1 class="display hero-services">
           UNDERSTANDING IS USEFUL.<br>
           <span class="pink">EVENTUALLY, YOU HAVE TO DO SOMETHING WITH IT.</span>
         </h1>
@@ -37,7 +37,7 @@ $pagePath = '/services';
   <section class="section tight" aria-label="Services overview">
     <div class="container">
       <p class="lead" style="max-width: 900px; font-size: clamp(1.25rem, 2.2vw, 1.65rem);">
-        The Whole Lot works with founders, organisations and teams on business, brand, marketing, communications and research problems. Sometimes we’re brought in for one question. Sometimes we end up helping build the whole thing.
+        Whole Lot Media works with founders, organisations and teams on business, brand, marketing, communications and research problems. Sometimes we’re brought in for one question. Sometimes we end up helping build the whole thing.
       </p>
     </div>
   </section>
@@ -223,33 +223,28 @@ $pagePath = '/services';
           </div>
         </article>
 
-        <!-- 05 Research & Cultural Intelligence -->
+        <!-- 05 Research & Cultural Intelligence (powered by Ground Signal) -->
         <article class="service-item-block" id="research" data-reveal>
           <div class="service-item-header">
             <span class="service-item-num">05</span>
-            <h2>RESEARCH & CULTURAL INTELLIGENCE</h2>
+            <h2>RESEARCH AND CULTURAL INTELLIGENCE</h2>
           </div>
           <div class="service-item-content">
             <div>
-              <p class="statement" style="font-size: 1.35rem; margin-bottom: 16px;">Sometimes the problem isn’t communication. You simply don’t understand the situation well enough yet.</p>
-              <p>Ground Signal is our evolving framework for examining historical signal, lived experience and emerging public signals together.</p>
+              <p>We built Ground Signal because the research industry still runs on surveys and focus groups designed in the 1990s. Our intelligence engine processes 300+ live data sources across eight signal layers, uses natural language processing purpose-built for Indian languages and dialects, and scores every insight for confidence before it reaches you.</p>
+              <p class="statement" style="font-size: 1.35rem; margin-top: 16px;">This is not a report. It is a live read on your market, your audience and your category, delivered with proof.</p>
               <div class="actions" style="margin-top: 24px;">
                 <a class="btn dark" href="/ground-signal">Explore Ground Signal →</a>
               </div>
             </div>
             <div>
-              <div class="kicker" style="color: var(--pink-ink);">Areas of inquiry:</div>
-              <div class="service-scope-list">
-                <div class="service-scope-item">Audience behaviour</div>
-                <div class="service-scope-item">Cultural context</div>
-                <div class="service-scope-item">Category shifts</div>
-                <div class="service-scope-item">Emerging conversations</div>
-                <div class="service-scope-item">Market-entry conditions</div>
-                <div class="service-scope-item">Founder/customer interviews</div>
-                <div class="service-scope-item">Perceptual research</div>
-                <div class="service-scope-item">Community behaviour</div>
-                <div class="service-scope-item">Historical context</div>
-                <div class="service-scope-item">Public signals</div>
+              <div class="kicker" style="color: var(--pink-ink);">What you get:</div>
+              <div class="service-scope-list service-scope-list--stack">
+                <div class="service-scope-item">Market and cultural reads at city, cohort and category level</div>
+                <div class="service-scope-item">ROAS diagnostics that go beyond platform metrics to find the real leak</div>
+                <div class="service-scope-item">Audience mood and sentiment analysis in Hindi, Hinglish, Tamil, Telugu, Kannada and more</div>
+                <div class="service-scope-item">Regulatory and claims checks before you publish</div>
+                <div class="service-scope-item">Every insight tagged: Verified, Strong, Directional or Hypothesis</div>
               </div>
             </div>
           </div>

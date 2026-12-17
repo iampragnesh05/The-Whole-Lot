@@ -1,6 +1,6 @@
 <?php
 /**
- * The Whole Lot — Contact Form Submission Handler
+ * Whole Lot Media — Contact Form Submission Handler
  */
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
@@ -69,7 +69,7 @@ if (!empty($turnstileSecret)) {
 // 3. Prepare Email
 $toEmail = $config['smtp']['to_email'] ?? 'hello@thewholelotmedia.com';
 $fromEmail = $config['smtp']['from_email'] ?? 'hello@thewholelotmedia.com';
-$subject = 'The Whole Lot Enquiry — ' . $type;
+$subject = 'Whole Lot Media Enquiry — ' . $type;
 
 $emailBody = "New enquiry received from the website:\n\n";
 $emailBody .= "Name: " . $name . "\n";
@@ -80,7 +80,7 @@ $emailBody .= "Date: " . date('Y-m-d H:i:s T') . "\n\n";
 $emailBody .= "Message:\n" . $message . "\n";
 
 $headers = [
-  'From: The Whole Lot <' . $fromEmail . '>',
+  'From: Whole Lot Media <' . $fromEmail . '>',
   'Reply-To: ' . $email,
   'Content-Type: text/plain; charset=UTF-8',
   'X-Mailer: PHP/' . phpversion()

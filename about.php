@@ -1,7 +1,7 @@
 <?php
 $page = 'about';
 $pageTitle = 'About';
-$pageDescription = 'About The Whole Lot, an independent strategy, research and growth practice founded by Avani Jain.';
+$pageDescription = 'About Whole Lot Media, an independent strategy, research and growth practice founded by Avani Jain.';
 $pagePath = '/about';
 ?>
 <!doctype html>
@@ -15,9 +15,9 @@ $pagePath = '/about';
 
 <main id="main-content">
   <!-- 1. Hero -->
-  <section class="page-hero" aria-label="About The Whole Lot">
+  <section class="page-hero" aria-label="About Whole Lot Media">
     <div class="container">
-      <span class="eyebrow">THE WHOLE LOT</span>
+      <span class="eyebrow">WHOLE LOT MEDIA</span>
       <h1 class="display">
         THE NAME WAS <span class="pink">NOT ACCIDENTAL.</span>
       </h1>
@@ -58,7 +58,7 @@ $pagePath = '/about';
         <p>This kept happening. Eventually it became difficult to pretend these were separate subjects.</p>
         <p>Sometimes that’s a marketing strategy. Sometimes that’s a brand foundation. Sometimes that’s a research study or an idea validation workshop. All respectable outcomes.</p>
         <p class="lead" style="font-size: 1.25rem;">
-          The Whole Lot exists to understand the larger systems surrounding human decisions and turn that understanding into something useful.
+          Whole Lot Media exists to understand the larger systems surrounding human decisions and turn that understanding into something useful.
         </p>
       </div>
     </div>
@@ -124,7 +124,7 @@ $pagePath = '/about';
         <div class="founder-portrait-box">
           <picture>
             <source srcset="/assets/img/founder.webp" type="image/webp">
-            <img src="/assets/img/founder.jpeg" alt="Avani Jain — Founder & Lead Consultant, The Whole Lot" width="1147" height="1280" loading="lazy" class="founder-portrait-img">
+            <img src="/assets/img/founder.jpeg" alt="Avani Jain — Founder & Lead Consultant, Whole Lot Media" width="1147" height="1280" loading="lazy" class="founder-portrait-img">
           </picture>
         </div>
         <div class="founder-portrait-caption">
@@ -140,19 +140,15 @@ $pagePath = '/about';
         <div class="kicker" style="color: var(--pink-ink); margin-bottom: 24px;">Founder & Lead Consultant</div>
 
         <p class="lead" style="font-size: 1.25rem;">
-          Avani has spent more than a decade working across brand strategy, marketing, communications, research, culture and business growth.
+          Avani Jain is the founder of The Whole Lot, a cultural intelligence, marketing, communications and research practice based in Bengaluru.
         </p>
 
         <p>
-          Her career has moved through advertising, D2C, finance, professional bodies, social-impact organisations, real estate, wellness, cultural institutions, oral history and entrepreneurship. This would make for a slightly confusing dropdown menu on LinkedIn. It has been considerably more useful in real life.
+          Over 11 years, her work has spanned brand strategy, PR, content, creative strategy and experiential across India, the US, Australia, New Zealand and Europe, serving D2C brands, MSMEs, museums, heritage institutions, NGOs and professional bodies.
         </p>
 
         <p>
-          Moving across different industries created a recurring habit: looking for the thing underneath the thing. That curiosity eventually became The Whole Lot and later informed the development of Ground Signal, an evolving framework for understanding the conditions shaping human behaviour.
-        </p>
-
-        <p>
-          Her work combines business strategy with interests in oral history, culture, behavioural sciences and systems thinking. She also teaches and facilitates workshops on entrepreneurship, idea validation and brand building.
+          She is currently building <a href="/ground-signal" style="font-weight: 700; text-decoration: underline;">Ground Signal</a>, a cultural and business intelligence platform that synthesises 300+ public data sources using natural language processing built for Indian languages, a proprietary confidence system and predictive analytics. Ground Signal is being piloted with entrepreneurs through Karnataka Digital Economy Mission.
         </p>
 
         <!-- Question List -->

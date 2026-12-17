@@ -32,6 +32,28 @@ if (isset($routes[$requestUri])) {
     }
 }
 
+// Redirect /blog and /blog/<slug> to /reflections equivalents
+if ($requestUri === 'blog') {
+    header('Location: /reflections', true, 301);
+    exit;
+}
+if (preg_match('#^blog/([a-z0-9-]+)$#', $requestUri, $m)) {
+    header('Location: /reflections/' . $m[1], true, 301);
+    exit;
+}
+
+// Support dynamic /reflections/<slug> routes
+if (preg_match('#^reflections/([a-z0-9-]+)$#', $requestUri, $m)) {
+    $directPhp = $baseDir . '/reflections/' . $m[1] . '.php';
+    if (file_exists($directPhp)) {
+        require $directPhp;
+        exit;
+    }
+    $_GET['slug'] = $m[1];
+    require $baseDir . '/reflections/post.php';
+    exit;
+}
+
 // Support direct .php file paths or reflections subpaths
 if (file_exists($baseDir . '/' . $requestUri . '.php')) {
     require $baseDir . '/' . $requestUri . '.php';

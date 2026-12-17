@@ -79,7 +79,7 @@ $pagePath = '/reflections/article-template';
       <div style="margin-top: 56px; padding: 32px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
         <div class="kicker">About the author</div>
         <p style="font-size: 0.9375rem; margin-bottom: 0;">
-          <strong>Avani Jain</strong> is the founder of The Whole Lot. She works at the intersection of brand strategy, cultural research and human behaviour.
+          <strong>Avani Jain</strong> is the founder of Whole Lot Media. She works at the intersection of brand strategy, cultural research and human behaviour.
         </p>
       </div>
 

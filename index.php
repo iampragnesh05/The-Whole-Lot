@@ -1,7 +1,7 @@
 <?php
 $page = 'home';
 $pageTitle = 'Strategy · Culture · Research · Growth';
-$pageDescription = 'The Whole Lot is an independent strategy, research and growth practice exploring how people, culture and context shape businesses and the world around them.';
+$pageDescription = 'Whole Lot Media is an independent strategy, research and growth practice exploring how people, culture and context shape businesses and the world around them.';
 $pagePath = '/';
 ?>
 <!doctype html>
@@ -14,41 +14,56 @@ $pagePath = '/';
 <?php include __DIR__ . '/partials/header.php'; ?>
 
 <main id="main-content">
-  <!-- 1. Home Hero (Asymmetric 4-4-4 Grid with Choreographed Load Animation) -->
-  <section class="home-hero" aria-label="Introduction hero">
-    <div class="container home-hero-grid">
-      <!-- Left Column: Typography -->
-      <div class="home-hero-text-col">
-        <span class="eyebrow hero-load-text1">THE WHOLE LOT</span>
-        <h1 class="home-hero-h1">
-          <span class="line-bold hero-load-text1">THE STORIES WE LIVE.</span>
-          <span class="line-reg hero-load-text2">THE SYSTEMS WE BUILD.</span>
-          <span class="line-bold hero-load-text3">THE THINGS HAPPENING UNDERNEATH.</span>
+  <!-- 1. Signal Hero (Ink Black, text stack + signal constellation) -->
+  <section class="signal-hero gs-type" aria-label="Introduction hero">
+    <div class="container signal-hero-grid">
+      <div class="signal-hero-text">
+        <span class="signal-eyebrow"><span class="signal-eyebrow-dot" aria-hidden="true"></span>GROUND SIGNAL</span>
+        <h1 class="signal-hero-h1">
+          <span>WE READ THE ROOM.</span>
+          <span>THEN WE READ THE DATA.</span>
         </h1>
-      </div>
-
-      <!-- Center & Right Columns: Photos in Wrap -->
-      <div class="home-hero-photos-wrap">
-        <picture class="home-hero-photo-col hero-load-img1">
-          <source srcset="/assets/img/home/hero-boardwalk-608.webp" type="image/webp">
-          <img class="home-hero-img" src="/assets/img/home/hero-boardwalk-608.jpg" width="608" height="760" alt="Person standing thoughtfully on a coastal boardwalk" loading="eager" fetchpriority="high">
-        </picture>
-
-        <picture class="home-hero-photo-col hero-load-img2">
-          <source srcset="/assets/img/home/hero-sunflowers-656.webp 656w, /assets/img/home/hero-sunflowers-640.webp 640w" type="image/webp">
-          <img class="home-hero-img" src="/assets/img/home/hero-sunflowers-656.jpg" width="656" height="820" alt="Person looking out across a field of vibrant sunflowers" loading="eager" fetchpriority="high">
-        </picture>
-      </div>
-
-      <!-- Paper Band Span Across Photo Columns -->
-      <div class="home-hero-band hero-load-band">
-        <p class="lead">The Whole Lot is an independent strategy, research and growth practice exploring how people, culture and context shape businesses and the world around them.</p>
-        <p>We work with brands, founders, institutions and emerging entrepreneurs to understand the thing underneath the thing — and decide what to do with it.</p>
+        <p class="signal-hero-body">Cultural intelligence. Predictive analytics. 300+ live data sources. Ground Signal is a platform that tells brands why their numbers move, what their audience actually feels, and what to do next.</p>
         <div class="actions">
-          <a class="btn dark" href="#ecosystem">Explore The Whole Lot →</a>
-          <a class="btn" href="/contact">Work With Us</a>
+          <a class="btn signal" href="/ground-signal">See what we see →</a>
         </div>
       </div>
+
+      <div class="signal-hero-art">
+<?php include __DIR__ . '/partials/constellation-hero.php'; ?>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1b. Signal Strip (visual proof point, not interactive) -->
+  <section class="signal-strip" aria-label="Signal layers Ground Signal reads">
+    <div class="container">
+      <ul class="signal-strip-list">
+        <li class="signal-strip-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 15l3-3 3 2 4-5"/></svg>
+          <span>Economic<span class="sr-only"> signals</span></span>
+        </li>
+        <li class="signal-strip-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>
+          <span>Cultural<span class="sr-only"> signals</span></span>
+        </li>
+        <li class="signal-strip-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="18" r="2.5"/><path d="M10.5 18V5c3 0 5 2 5 4.5"/></svg>
+          <span>Audio<span class="sr-only"> signals</span></span>
+        </li>
+        <li class="signal-strip-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="7" r="2.5"/><circle cx="10" cy="17" r="2.5"/><path d="M9.5 7h5M8 9.3l1.3 5.4"/></svg>
+          <span>Spatial<span class="sr-only"> signals</span></span>
+        </li>
+        <li class="signal-strip-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h12M4 18h8"/></svg>
+          <span>Discourse<span class="sr-only"> signals</span></span>
+        </li>
+        <li class="signal-strip-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg>
+          <span>Legal<span class="sr-only"> signals</span></span>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -59,7 +74,7 @@ $pagePath = '/';
       <div class="home-intro-col-photo">
         <picture>
           <source srcset="/assets/img/home/intro-orange-wall-720.webp 720w, /assets/img/home/intro-orange-wall-640.webp 640w" type="image/webp">
-          <img src="/assets/img/home/intro-orange-wall-720.jpg" width="720" height="900" alt="Warm terracotta wall texture with person in doorway" loading="eager">
+          <img src="/assets/img/home/intro-orange-wall-720.jpg" width="720" height="900" alt="Warm terracotta wall texture with person in doorway" loading="lazy">
         </picture>
       </div>
 
@@ -83,7 +98,7 @@ $pagePath = '/';
       <div class="home-intro-col-photo">
         <picture>
           <source srcset="/assets/img/home/intro-stone-alley-720.webp 720w, /assets/img/home/intro-stone-alley-640.webp 640w" type="image/webp">
-          <img src="/assets/img/home/intro-stone-alley-720.jpg" width="720" height="900" alt="Historic stone alleyway with person walking" loading="eager">
+          <img src="/assets/img/home/intro-stone-alley-720.jpg" width="720" height="900" alt="Historic stone alleyway with person walking" loading="lazy">
         </picture>
       </div>
     </div>
@@ -96,17 +111,17 @@ $pagePath = '/';
           <p>People carrying memories, aspirations, anxieties, habits, histories, identities, contradictions and very strong opinions about things nobody expected them to care about.</p>
         </div>
         <div>
-          <p>The Whole Lot began as a marketing and communications practice. Then the questions got bigger. Why do people behave the way they do? Why does something work in one city and fall flat in another? What happens before a trend becomes visible? What gets lost when we study human behaviour only through dashboards?</p>
-          <p>Today, The Whole Lot sits somewhere between business strategy, cultural research, marketing, communications, entrepreneurship and human behaviour. We observe. We research. We connect things that may not initially appear connected. And then we make something useful from what we find.</p>
+          <p>Whole Lot Media began as a marketing and communications practice. Then the questions got bigger. Why do people behave the way they do? Why does something work in one city and fall flat in another? What happens before a trend becomes visible? What gets lost when we study human behaviour only through dashboards?</p>
+          <p>Today, Whole Lot Media sits somewhere between business strategy, cultural research, marketing, communications, entrepreneurship and human behaviour. We observe. We research. We connect things that may not initially appear connected. And then we make something useful from what we find.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 3. The Whole Lot Ecosystem (4 Editorial Index Rows) -->
+  <!-- 3. Whole Lot Media Ecosystem (4 Editorial Index Rows) -->
   <section class="section" id="ecosystem" aria-label="Practice Ecosystem">
     <div class="container">
-      <span class="eyebrow">THE WHOLE LOT ECOSYSTEM</span>
+      <span class="eyebrow">WHOLE LOT MEDIA ECOSYSTEM</span>
       <h2 class="display small">ONE PRACTICE. <span class="pink">SEVERAL WAYS OF LOOKING.</span></h2>
 
       <div class="ecosystem-index" data-reveal>
@@ -117,17 +132,27 @@ $pagePath = '/';
             <h3>Turning understanding into action.</h3>
             <p>Brand strategy, marketing, communications, PR, digital experiences, research and growth consulting.</p>
           </div>
-          <div class="ecosystem-arrow">↗</div>
+          <div class="ecosystem-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+              <path d="M7 17L17 7M17 7H8M17 7V16"/>
+            </svg>
+          </div>
         </a>
 
-        <!-- Row 2: Ground Signal -->
-        <a class="ecosystem-row" href="/ground-signal">
-          <div class="ecosystem-name">Ground Signal</div>
+        <!-- Row 2: Ground Signal Platform (distinct product card) -->
+        <a class="ecosystem-row ecosystem-row--platform" href="/ground-signal">
+          <div class="ecosystem-name">Ground Signal Platform</div>
           <div class="ecosystem-content">
-            <h3>Read the ground before you read the signal.</h3>
-            <p>An evolving framework for understanding the conditions underneath behaviour.</p>
+            <p>A cultural and business intelligence engine powered by 300+ live data sources, natural language processing across Indian languages, and a proprietary confidence system. Ground Signal reads economic, cultural, spatial, audio, discourse, legal and policy signals to tell you why your numbers moved and what to do next. Built for D2C founders, agencies and marketing teams.</p>
+            <div class="gs-tags">
+              <span>Predictive analytics</span><span>NLP</span><span>Indian languages</span><span>Confidence-scored insights</span>
+            </div>
           </div>
-          <div class="ecosystem-arrow">↗</div>
+          <div class="ecosystem-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+              <path d="M7 17L17 7M17 7H8M17 7V16"/>
+            </svg>
+          </div>
         </a>
 
         <!-- Row 3: The Founders Lab -->
@@ -137,7 +162,11 @@ $pagePath = '/';
             <h3>Before you build the business, investigate the idea.</h3>
             <p>Research, mentorship and practical support for young entrepreneurs.</p>
           </div>
-          <div class="ecosystem-arrow">↗</div>
+          <div class="ecosystem-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+              <path d="M7 17L17 7M17 7H8M17 7V16"/>
+            </svg>
+          </div>
         </a>
 
         <!-- Row 4: Reflections -->
@@ -147,7 +176,11 @@ $pagePath = '/';
             <h3>Things we notice when we’re paying attention.</h3>
             <p>Not trend reports. Not thought leadership for the sake of LinkedIn. Mostly curiosity with somewhere to go.</p>
           </div>
-          <div class="ecosystem-arrow">↗</div>
+          <div class="ecosystem-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+              <path d="M7 17L17 7M17 7H8M17 7V16"/>
+            </svg>
+          </div>
         </a>
       </div>
     </div>
@@ -318,7 +351,7 @@ $pagePath = '/';
           <a class="btn" href="/services">View All Services</a>
         </div>
         <p style="font-family: var(--font-body); font-weight: 700; font-size: 0.8125rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink);">
-          THE WHOLE LOT — Look closer. There is always more.
+          WHOLE LOT MEDIA — Look closer. There is always more.
         </p>
       </div>
     </div>

@@ -17,6 +17,15 @@ Options -Indexes
   RewriteCond %{REQUEST_URI} !^/index\.php$
   RewriteRule ^ /%1 [R=301,L]
 
+  # Redirect /blog and /blog/<slug> to /reflections equivalents
+  RewriteRule ^blog/?$ /reflections [R=301,L]
+  RewriteRule ^blog/([a-z0-9-]+)/?$ /reflections/$1 [R=301,L]
+
+  # Route /reflections/<slug> to reflections/post.php (except existing files)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^reflections/([a-z0-9-]+)/?$ reflections/post.php?slug=$1 [L,QSA]
+
   # Check if the requested file with .php extension exists
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME}\.php -f

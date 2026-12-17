@@ -1,7 +1,7 @@
 <?php
 $page = 'thank-you';
 $pageTitle = 'Thank You';
-$pageDescription = 'Thank you for contacting The Whole Lot. We will review your message and reply promptly.';
+$pageDescription = 'Thank you for contacting Whole Lot Media. We will review your message and reply promptly.';
 $pagePath = '/thank-you';
 ?>
 <!doctype html>
@@ -17,7 +17,7 @@ $pagePath = '/thank-you';
   <section class="section" style="padding: clamp(100px, 14vw, 180px) 0;">
     <div class="container-narrow" style="text-align: center;">
       <span class="eyebrow" style="margin-bottom: 16px;">MESSAGE RECEIVED</span>
-      <h1 class="display" style="font-size: clamp(2.8rem, 6.5vw, 5.5rem); margin-bottom: 24px;">
+      <h1 class="display hero-thankyou">
         THANK YOU FOR <br>
         <span class="pink">REACHING OUT.</span>
       </h1>

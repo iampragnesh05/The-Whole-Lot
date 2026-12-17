@@ -1,7 +1,7 @@
 <?php
 $page = 'ground-signal';
-$pageTitle = 'Ground Signal — Research & Intelligence';
-$pageDescription = 'Ground Signal is The Whole Lot’s evolving research and intelligence framework for understanding the conditions underneath human behaviour.';
+$pageTitle = 'Ground Signal — Cultural & Business Intelligence Platform';
+$pageDescription = 'Ground Signal is a cultural and business intelligence platform built on 300+ live data sources, Indian language NLP and confidence-scored insights. It tells brands why their numbers move and what to do next.';
 $pagePath = '/ground-signal';
 ?>
 <!doctype html>
@@ -13,224 +13,160 @@ $pagePath = '/ground-signal';
 <div class="site-shell">
 <?php include __DIR__ . '/partials/header.php'; ?>
 
-<main id="main-content">
-  <!-- 1. Hero with Staggered Signal Phrases -->
-  <section class="page-hero" aria-label="Ground Signal Hero">
-    <div class="container">
-      <span class="eyebrow">GROUND SIGNAL</span>
-      <h1 class="display">
-        READ THE GROUND <br>
-        <span class="pink">BEFORE YOU READ THE SIGNAL.</span>
-      </h1>
-
-      <div class="intro" style="margin-top: 32px;" data-reveal>
-        <div style="font-size: 1.125rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px;">
-          Most research begins when behaviour becomes visible:
-        </div>
-        <div style="font-family: var(--font-body); font-size: clamp(1.2rem, 2.2vw, 1.6rem); line-height: 1.4; color: var(--ink);">
-          A search. · A purchase. · A trend. · A conversation spike.
-        </div>
-        <p class="statement" style="font-size: clamp(1.4rem, 2.5vw, 2rem); margin-top: 18px; color: var(--pink-ink);">
-          Ground Signal asks a different question: What was happening before that?
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 2. The Idea -->
-  <section class="section" aria-label="Core thesis">
-    <div class="container grid-2" data-reveal>
+<main id="main-content" class="gs-page">
+  <!-- Hero -->
+  <section class="gs-hero" aria-label="Ground Signal">
+    <div class="container gs-hero-grid">
       <div>
-        <span class="eyebrow">THE IDEA</span>
-        <h2 class="display small">
-          HUMAN BEHAVIOUR RARELY BEGINS AT THE MOMENT <span class="pink">WE MEASURE IT.</span>
-        </h2>
-      </div>
-      <div>
-        <p class="lead" style="font-size: 1.25rem;">
-          Before somebody buys differently, moves differently, eats differently, votes differently, works differently or thinks differently, conditions have usually been changing around them.
-        </p>
-        <p>
-          Economics, physical environments, cultural inheritance, technological adoption, social frictions, language evolution, emotional exhaustion and changing aspirations all shape the ground long before a dashboard registers an inflection point.
-        </p>
-        <p class="muted">
-          Ground Signal is an evolving research and intelligence framework designed to examine those conditions together.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3. Why It Exists: 3 Rising Steps -->
-  <section class="section dark" aria-label="Why Ground Signal exists">
-    <div class="container">
-      <span class="eyebrow on-dark">WHY IT EXISTS</span>
-      <h2 class="display small">
-        NOT PREDICTION AS CERTAINTY.<br>
-        <span class="pink">PATTERN RECOGNITION WITH CONTEXT.</span>
-      </h2>
-
-      <!-- 3 Rising Steps Grid -->
-      <div class="grid-3" style="margin-top: 48px; align-items: stretch;" data-reveal>
-        <!-- Step 1: Dashboards -->
-        <div style="border-top: 1px solid rgba(255,255,255,0.2); padding-top: 24px;">
-          <div class="kicker" style="color: #A09C96;">Level 01</div>
-          <h3 style="font-family: var(--font-display); font-size: 2.2rem; color: #FFFFFF; margin: 8px 0;">Dashboards</h3>
-          <p style="color: #D4CEC4;">Excellent at telling us:</p>
-          <p class="statement" style="font-size: 1.4rem; color: #FFFFFF;">What happened?</p>
-        </div>
-
-        <!-- Step 2: Trend Reports -->
-        <div style="border-top: 1px solid rgba(255,255,255,0.4); padding-top: 24px; transform: translateY(-8px);">
-          <div class="kicker" style="color: #A09C96;">Level 02</div>
-          <h3 style="font-family: var(--font-display); font-size: 2.2rem; color: #FFFFFF; margin: 8px 0;">Trend Reports</h3>
-          <p style="color: #D4CEC4;">Often tell us:</p>
-          <p class="statement" style="font-size: 1.4rem; color: #FFFFFF;">What is happening?</p>
-        </div>
-
-        <!-- Step 3: Ground Signal (Highlighted in Pink Outline) -->
-        <div style="border: 2px solid var(--pink); padding: 28px 24px; background: rgba(255, 45, 122, 0.06); transform: translateY(-16px);">
-          <div class="kicker" style="color: var(--pink);">Level 03 · Deep Context</div>
-          <h3 style="font-family: var(--font-display); font-size: 2.4rem; color: #FFFFFF; margin: 8px 0;">Ground Signal</h3>
-          <p style="color: #FFFFFF;">Interrogates the underlying conditions:</p>
-          <p class="statement" style="font-size: 1.4rem; color: var(--pink);">Why might this be happening now? What emerges next?</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. Three Strata Layers (Geological Stack Darkening with Depth) -->
-  <section class="section paper" aria-label="The Three Layers of Ground Signal">
-    <div class="container">
-      <span class="eyebrow">HOW GROUND SIGNAL LOOKS</span>
-      <h2 class="display small">THREE BROAD <span class="pink">LAYERS.</span></h2>
-
-      <div class="strata-stack" data-reveal>
-        <!-- Top Strata: Public Signals -->
-        <div class="strata-layer strata-layer-public">
-          <div class="kicker" style="color: var(--pink-ink);">Layer 01 · The Surface</div>
-          <h3>PUBLIC SIGNALS</h3>
-          <p class="statement" style="font-size: 1.3rem; margin: 12px 0;">What is becoming visible?</p>
-          <p>Economic behaviour, search volume, cultural conversations, entertainment choices, places opening and closing, media shifts, policy debates, creator communities, slang, music and community rituals.</p>
-          <p class="muted" style="font-size: 0.9375rem; margin-top: 12px;">None explains a person alone. Together they begin to tell a coherent story.</p>
-        </div>
-
-        <!-- Middle Strata: Lived Experience -->
-        <div class="strata-layer strata-layer-lived">
-          <div class="kicker" style="color: var(--pink-ink);">Layer 02 · Daily Reality</div>
-          <h3>LIVED EXPERIENCE</h3>
-          <p class="statement" style="font-size: 1.3rem; margin: 12px 0;">What does everyday life actually feel like?</p>
-          <p>What do people see, hear, navigate, avoid, tolerate, and quietly aspire towards? The sensory and social texture of existence.</p>
-          <p class="muted" style="font-size: 0.9375rem; margin-top: 12px;">What does a city, a neighbourhood, a workplace or a family kitchen quietly teach somebody?</p>
-        </div>
-
-        <!-- Deep Strata: Historical Signal -->
-        <div class="strata-layer strata-layer-historical">
-          <div class="kicker" style="color: var(--pink);">Layer 03 · Deep Bedrock</div>
-          <h3>HISTORICAL SIGNAL</h3>
-          <p class="statement" style="font-size: 1.3rem; margin: 12px 0;">What happened before the present?</p>
-          <p>Migration histories, economic memory, spiritual traditions, trade corridors, agricultural legacies, language shifts, colonial imprints, and collective triumphs or traumas.</p>
-          <p style="color: var(--pink); font-size: 0.9375rem; margin-top: 12px; font-weight: 700;">The past has an irritating habit of continuing to exist inside the present.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. WEWN Interactive Component (Accordion with Modifier Classes) -->
-  <section class="section" aria-label="WEWN Interrogation Framework">
-    <div class="container">
-      <span class="eyebrow">THE QUESTIONS</span>
-      <h2 class="display small">A SIMPLE RECURRING <span class="pink">INTERROGATION.</span></h2>
-
-      <div class="wewn-component wewn--reference" data-reveal>
-        <div class="wewn-grid">
-          <!-- W: What -->
-          <button class="wewn-col-btn" aria-expanded="true" aria-controls="wewn-panel-1">
-            <span class="wewn-letter">W</span>
-            <span class="wewn-label">WHAT</span>
-            <div class="wewn-question-collapse" id="wewn-panel-1">
-              <div class="wewn-question-text">What is happening?</div>
-            </div>
-          </button>
-
-          <!-- E: Emotion -->
-          <button class="wewn-col-btn" aria-expanded="false" aria-controls="wewn-panel-2">
-            <span class="wewn-letter">E</span>
-            <span class="wewn-label">EMOTION</span>
-            <div class="wewn-question-collapse" id="wewn-panel-2">
-              <div class="wewn-question-text">What emotion may sit underneath it?</div>
-            </div>
-          </button>
-
-          <!-- W: Why Now -->
-          <button class="wewn-col-btn" aria-expanded="false" aria-controls="wewn-panel-3">
-            <span class="wewn-letter">W</span>
-            <span class="wewn-label">WHY NOW</span>
-            <div class="wewn-question-collapse" id="wewn-panel-3">
-              <div class="wewn-question-text">Why might it be happening now?</div>
-            </div>
-          </button>
-
-          <!-- N: Next -->
-          <button class="wewn-col-btn" aria-expanded="false" aria-controls="wewn-panel-4">
-            <span class="wewn-letter">N</span>
-            <span class="wewn-label">NEXT</span>
-            <div class="wewn-question-collapse" id="wewn-panel-4">
-              <div class="wewn-question-text">What could emerge next?</div>
-            </div>
-          </button>
-        </div>
-
-        <div class="wewn-footer-note">
-          We call this WEWN. Because apparently even people suspicious of frameworks eventually create acronyms.
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. Where It Can Be Used -->
-  <section class="section paper" aria-label="Applications of Ground Signal">
-    <div class="container grid-2" data-reveal>
-      <div>
-        <span class="eyebrow">APPLICATIONS</span>
-        <h2 class="display small">WHERE GROUND SIGNAL <span class="pink">IS APPLIED.</span></h2>
-        <p class="lead" style="margin-top: 20px;">
-          The framework is currently in beta testing. Which means we’re testing where it is genuinely useful, where it isn’t, and which parts sound clever but need to be thrown away.
-        </p>
-      </div>
-
-      <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 24px; align-self: center;">
-        <div style="padding: 10px 0; border-bottom: 1px solid var(--line); font-weight: 700;">Brand strategy</div>
-        <div style="padding: 10px 0; border-bottom: 1px solid var(--line); font-weight: 700;">Audience intelligence</div>
-        <div style="padding: 10px 0; border-bottom: 1px solid var(--line); font-weight: 700;">Market entry</div>
-        <div style="padding: 10px 0; border-bottom: 1px solid var(--line); font-weight: 700;">Cultural research</div>
-        <div style="padding: 10px 0; border-bottom: 1px solid var(--line); font-weight: 700;">Early opportunity identification</div>
-        <div style="padding: 10px 0; border-bottom: 1px solid var(--line); font-weight: 700;">City & place research</div>
-        <div style="padding: 10px 0; border-bottom: 1px solid var(--line); font-weight: 700;">Founder decision-making</div>
-        <div style="padding: 10px 0; border-bottom: 1px solid var(--line); font-weight: 700;">Communication strategy</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 7. Work with Ground Signal Live Banner -->
-  <section class="full-banner full-banner-gs" aria-label="Work with Ground Signal">
-    <picture>
-      <source srcset="/assets/img/ground-signal/work-with-gs-bg-1920.webp 1920w, /assets/img/ground-signal/work-with-gs-bg-1280.webp 1280w, /assets/img/ground-signal/work-with-gs-bg-768.webp 768w" type="image/webp">
-      <img class="banner-bg-img" src="/assets/img/ground-signal/work-with-gs-bg-1920.jpg" width="1920" height="1080" alt="Atmospheric research landscape" loading="lazy" decoding="async" data-parallax="20">
-    </picture>
-    <div class="banner-gradient-bottom"></div>
-
-    <div class="container" style="position: relative; height: 100%;">
-      <div class="gs-work-panel" data-reveal>
-        <span class="eyebrow on-dark">WORK WITH GROUND SIGNAL</span>
-        <p class="lead" style="color: #FFFFFF; font-size: clamp(1.2rem, 2vw, 1.5rem); margin-bottom: 16px;">
-          We are currently open to selected research questions and beta collaborations.
-        </p>
-        <p class="statement" style="font-weight: 700; color: #FFFFFF; font-size: clamp(1.5rem, 2.8vw, 2.4rem); line-height: 1.2; margin-bottom: 28px;">
-          Trying to understand why something is changing, what may be forming underneath a market, or what conventional research isn’t quite explaining?
-        </p>
+        <span class="eyebrow">WHOLE LOT MEDIA · PLATFORM · EARLY ACCESS</span>
+        <h1 class="gs-hero-title">GROUND SIGNAL</h1>
+        <p class="gs-hero-sub">Cultural and business intelligence. Built on data. Delivered with proof.</p>
         <div class="actions">
-          <a class="btn pink" href="/contact?type=Ground%20Signal">Bring Us a Question →</a>
+          <a class="btn signal" href="#early-access">Request early access →</a>
+          <a class="btn signal-ghost" href="#modules">See the modules</a>
         </div>
+      </div>
+      <div class="gs-hero-art">
+<?php include __DIR__ . '/partials/constellation-hero.php'; ?>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: The problem -->
+  <section class="gs-section" aria-label="The problem">
+    <div class="container grid-2" data-reveal>
+      <div>
+        <span class="eyebrow">THE PROBLEM</span>
+        <h2 class="display small">EVERY BRAND HAS DATA. <span class="pink">ALMOST NONE OF IT EXPLAINS WHY.</span></h2>
+      </div>
+      <div>
+        <p class="lead">Your ROAS report tells you a campaign underperformed. It does not tell you that your audience’s mood shifted three weeks ago, that a competitor’s pricing move changed the category frame, or that the platform algorithm now penalises the hook format you are running.</p>
+        <p>Those answers live in signals most tools never touch: what people search for at 2am, what music is trending in your target city, what comedians are joking about, what a regulatory body quietly flagged last Tuesday. Ground Signal reads all of it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: What Ground Signal is -->
+  <section class="gs-section alt" aria-label="What Ground Signal is">
+    <div class="container grid-2" data-reveal>
+      <div>
+        <span class="eyebrow">WHAT GROUND SIGNAL IS</span>
+        <h2 class="display small">AN INTELLIGENCE ENGINE, <span class="pink">NOT A DASHBOARD.</span></h2>
+      </div>
+      <div>
+        <p class="lead">Dashboards show you what happened. Ground Signal tells you why it happened, what your audience is feeling, and what to do next.</p>
+        <p>Every insight is confidence-scored: Verified, Strong, Directional or Hypothesis. You always know how much weight to put on a recommendation.</p>
+        <div class="gs-badges" role="list" aria-label="Confidence levels">
+          <span class="gs-badge gs-badge--verified" role="listitem">Verified</span>
+          <span class="gs-badge gs-badge--strong" role="listitem">Strong</span>
+          <span class="gs-badge gs-badge--directional" role="listitem">Directional</span>
+          <span class="gs-badge gs-badge--hypothesis" role="listitem">Hypothesis</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: The technology -->
+  <section class="gs-section" aria-label="The technology">
+    <div class="container">
+      <span class="eyebrow">THE TECHNOLOGY</span>
+      <h2 class="display small">WHAT <span class="pink">POWERS IT.</span></h2>
+
+      <div class="gs-tech-grid" data-reveal>
+        <article class="gs-card">
+          <span class="gs-card-kicker gs-mono">01 · Sources</span>
+          <h3>300+ live data sources</h3>
+          <p>Economic filings, spatial footfall, social discourse, OTT and music trends, influencer signals, news, policy and legal rulings. Eight signal layers, continuously monitored.</p>
+        </article>
+        <article class="gs-card">
+          <span class="gs-card-kicker gs-mono">02 · Language</span>
+          <h3>Indian language NLP</h3>
+          <p>Purpose-built natural language processing for Hindi, Hinglish, Tamil, Telugu, Kannada, Marathi, Bengali and more. Trained to read sarcasm, code-switching and cultural context, not just keywords.</p>
+        </article>
+        <article class="gs-card">
+          <span class="gs-card-kicker gs-mono">03 · Proof</span>
+          <h3>Confidence-scored output</h3>
+          <p>Every claim carries a confidence tag. No invented statistics, no unverified quotes. When there is not enough signal, we say so. The system abstains rather than guesses.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: The modules -->
+  <section class="gs-section dark" id="modules" aria-label="The modules">
+    <div class="container">
+      <span class="eyebrow">WHAT IT DOES</span>
+      <h2 class="display small">THE <span class="pink">MODULES.</span></h2>
+
+      <div class="gs-modules" data-reveal>
+        <article class="gs-module">
+          <div class="gs-module-head"><h3>ROAS X-ray</h3><span class="gs-status gs-status--live">Live</span></div>
+          <p>Platform vs store ROAS, breakeven analysis, five leaks diagnosed, then actions ranked by impact.</p>
+        </article>
+        <article class="gs-module">
+          <div class="gs-module-head"><h3>Market Read</h3><span class="gs-status gs-status--live">Live</span></div>
+          <p>City-level cultural and economic intelligence for any cohort, category and decision.</p>
+        </article>
+        <article class="gs-module">
+          <div class="gs-module-head"><h3>Message Lab</h3><span class="gs-status">Coming soon</span></div>
+          <p>Scores your live ads against your audience’s current mood. Keep, fix or replace.</p>
+        </article>
+        <article class="gs-module">
+          <div class="gs-module-head"><h3>Ad Builder</h3><span class="gs-status">Coming soon</span></div>
+          <p>Finds saturated and ownable language in your category. Builds hooks and briefs.</p>
+        </article>
+        <article class="gs-module">
+          <div class="gs-module-head"><h3>RTO Map</h3><span class="gs-status">Coming soon</span></div>
+          <p>Return-to-origin rates by city, money lost, likely causes, fixes.</p>
+        </article>
+        <article class="gs-module">
+          <div class="gs-module-head"><h3>Channel Fit</h3><span class="gs-status">Coming soon</span></div>
+          <p>Should you go on quick commerce, marketplaces or modern trade? Unit economics and city mix decide.</p>
+        </article>
+        <article class="gs-module">
+          <div class="gs-module-head"><h3>Claim Check</h3><span class="gs-status">Coming soon</span></div>
+          <p>Flags risky ad and influencer claims against 14 regulatory rules before you post.</p>
+        </article>
+        <article class="gs-module">
+          <div class="gs-module-head"><h3>Social Listening</h3><span class="gs-status">Coming soon</span></div>
+          <p>Reads comments, reviews and DMs for sentiment, sarcasm, Hinglish intent and risk.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Who it is for -->
+  <section class="gs-section" aria-label="Who it is for">
+    <div class="container">
+      <span class="eyebrow">WHO IT IS FOR</span>
+      <h2 class="display small">BUILT FOR PEOPLE <span class="pink">WHO SELL THINGS.</span></h2>
+
+      <div class="gs-audience" data-reveal>
+        <div class="gs-audience-item">
+          <h3>D2C founders and MSMEs</h3>
+          <p>who need answers fast and cannot afford a six-week consulting engagement.</p>
+        </div>
+        <div class="gs-audience-item">
+          <h3>Growth and marketing agencies</h3>
+          <p>managing multiple brand accounts who need cultural context alongside performance data.</p>
+        </div>
+        <div class="gs-audience-item">
+          <h3>In-house marketing and business teams</h3>
+          <p>who want to understand why a campaign stopped working.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Closing CTA -->
+  <section class="gs-cta" id="early-access" aria-label="Request early access">
+    <img class="gs-cta-art" src="/assets/img/ground-signal/constellation.svg" width="640" height="560" alt="" aria-hidden="true" loading="lazy">
+    <div class="container" data-reveal>
+      <span class="eyebrow on-dark">EARLY ACCESS</span>
+      <h2 class="display small">SEE WHAT YOUR DATA <span class="pink">IS NOT TELLING YOU.</span></h2>
+      <p class="lead">Ground Signal is in early access. If you run a consumer brand in India, we would like to show you what a read on your category looks like.</p>
+      <div class="actions">
+        <a class="btn signal" href="mailto:avajain15@gmail.com?subject=Ground%20Signal%20early%20access">Request early access →</a>
       </div>
     </div>
   </section>

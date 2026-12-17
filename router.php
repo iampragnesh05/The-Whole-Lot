@@ -18,6 +18,28 @@ if ($uri === '/' || $uri === '') {
     exit;
 }
 
+// 2b. Redirect /blog and /blog/<slug> to /reflections equivalents
+if (preg_match('#^/blog/?$#', $uri)) {
+    header('Location: /reflections', true, 301);
+    exit;
+}
+if (preg_match('#^/blog/([a-z0-9-]+)/?$#', $uri, $m)) {
+    header('Location: /reflections/' . $m[1], true, 301);
+    exit;
+}
+
+// 2c. Dynamic Reflections article routing (/reflections/<slug>)
+if (preg_match('#^/reflections/([a-z0-9-]+)/?$#', $uri, $m)) {
+    $slugPhp = __DIR__ . '/reflections/' . $m[1] . '.php';
+    if (file_exists($slugPhp)) {
+        require $slugPhp;
+        exit;
+    }
+    $_GET['slug'] = $m[1];
+    require __DIR__ . '/reflections/post.php';
+    exit;
+}
+
 // 3. Clean URL rewrite (e.g. /about -> /about.php)
 $trimmedUri = trim($uri, '/');
 if (file_exists(__DIR__ . '/' . $trimmedUri . '.php')) {

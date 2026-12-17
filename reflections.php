@@ -1,8 +1,23 @@
 <?php
 $page = 'reflections';
 $pageTitle = 'Reflections';
-$pageDescription = 'Reflections from The Whole Lot: observations about people, culture, business, memory, behaviour and change.';
+$pageDescription = 'Reflections from Whole Lot Media: observations about people, culture, business, memory, behaviour and change.';
 $pagePath = '/reflections';
+
+$postsFile = __DIR__ . '/reflections/posts.json';
+$posts = file_exists($postsFile) ? json_decode(file_get_contents($postsFile), true) : [];
+if (!is_array($posts)) $posts = [];
+
+$categories = [
+  'All Notes',
+  'Hidden in Plain Sight',
+  'Stories That Built Us',
+  'Marketing, But Human',
+  'Field Notes',
+  'Whole Lot Media Thinking',
+  'Making Whole Lot Media',
+  'Right Now',
+];
 ?>
 <!doctype html>
 <html lang="en">
@@ -48,41 +63,81 @@ $pagePath = '/reflections';
     </div>
   </section>
 
-  <!-- 3. Category Filter Bar & Empty State with Newsletter Signup -->
+  <!-- 3. Category Filter Bar & Reflections Grid -->
   <section class="section paper" aria-label="Reflections Archive">
     <div class="container">
       <span class="eyebrow">CATEGORIES</span>
-      
+
       <!-- Category Filter Bar -->
-      <div class="reflections-filter-bar" data-reveal>
-        <button class="filter-btn active">All Notes</button>
-        <button class="filter-btn">Hidden in Plain Sight</button>
-        <button class="filter-btn">Stories That Built Us</button>
-        <button class="filter-btn">Marketing, But Human</button>
-        <button class="filter-btn">Field Notes</button>
-        <button class="filter-btn">The Whole Lot Thinking</button>
-        <button class="filter-btn">Making The Whole Lot</button>
+      <div class="reflections-filter-bar" role="group" aria-label="Filter reflections by category" data-reveal>
+        <?php foreach ($categories as $idx => $cat): ?>
+          <button
+            type="button"
+            class="filter-btn <?= $idx === 0 ? 'active' : '' ?>"
+            data-filter="<?= htmlspecialchars($cat) ?>"
+            aria-pressed="<?= $idx === 0 ? 'true' : 'false' ?>"
+          ><?= htmlspecialchars($cat) ?></button>
+        <?php endforeach; ?>
       </div>
 
-      <!-- Empty State & Newsletter Signup -->
-      <div class="reflections-empty-state" data-reveal>
+      <!-- Published Reflections Grid -->
+      <div class="reflections-grid" id="reflections-grid">
+        <?php foreach ($posts as $idx => $post): ?>
+          <article
+            class="reflection-card <?= $idx === 0 ? 'is-featured' : '' ?>"
+            data-category="<?= htmlspecialchars($post['category']) ?>"
+            data-reveal
+          >
+            <a href="<?= htmlspecialchars($post['url']) ?>" class="reflection-card-link">
+              <?php if (!empty($post['banner'])): ?>
+              <div class="reflection-card-img-box">
+                <img
+                  src="<?= htmlspecialchars($post['banner']) ?>"
+                  alt="<?= htmlspecialchars($post['title']) ?>"
+                  width="1600"
+                  height="900"
+                  loading="<?= $idx < 2 ? 'eager' : 'lazy' ?>"
+                >
+              </div>
+              <?php endif; ?>
+
+              <div class="reflection-card-body">
+                <div class="reflection-card-top">
+                  <span class="eyebrow" style="margin-bottom: 10px;"><?= htmlspecialchars($post['category']) ?></span>
+                  <h2 class="reflection-card-title"><?= htmlspecialchars($post['title']) ?></h2>
+                  <p class="reflection-card-excerpt"><?= htmlspecialchars(html_entity_decode(strip_tags($post['tldr']), ENT_QUOTES | ENT_HTML5, 'UTF-8')) ?></p>
+                </div>
+
+                <div class="reflection-card-footer">
+                  <span class="reflection-card-meta">
+                    <?= htmlspecialchars($post['date']) ?> · <?= htmlspecialchars($post['readTime']) ?>
+                  </span>
+                  <span class="reflection-card-cta">Read →</span>
+                </div>
+              </div>
+            </a>
+          </article>
+        <?php endforeach; ?>
+      </div>
+
+      <!-- Empty Filter State -->
+      <div class="reflections-filter-empty" id="reflections-filter-empty" hidden>
+        <p class="muted">No reflections found in this category yet.</p>
+      </div>
+
+      <!-- Newsletter Dispatch -->
+      <div class="reflections-empty-state" style="margin-top: 64px;" data-reveal>
         <div class="kicker" style="color: var(--pink-ink);">Editorial Dispatch</div>
-        <h3>The first reflections are being written.</h3>
+        <h3>Receive new reflections when they land.</h3>
         <p class="muted" style="max-width: 540px; margin: 0 auto 24px;">
           We don’t publish because the internet needs more content. It doesn’t. We publish when an observation has somewhere meaningful to go.
         </p>
 
-        <!-- Newsletter Placeholder Form -->
-        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for your interest! The first dispatch will arrive shortly.');">
+        <form class="newsletter-form" id="newsletter-form">
           <input type="email" class="newsletter-input" placeholder="Enter your email address" required aria-label="Email address for reflections dispatch">
           <button type="submit" class="btn pink">Join the List</button>
         </form>
-
-        <div style="margin-top: 36px;">
-          <a href="/reflections/article-template" class="btn light" style="border-color: var(--line); color: var(--ink);">
-            Preview Sample Article Layout →
-          </a>
-        </div>
+        <p class="newsletter-status" id="newsletter-status" aria-live="polite" hidden></p>
       </div>
     </div>
   </section>

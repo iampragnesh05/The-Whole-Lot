@@ -1,7 +1,7 @@
 <?php
 $page = 'work';
 $pageTitle = 'Work';
-$pageDescription = 'Selected work from The Whole Lot across brand strategy, growth, communications, research, digital experiences and cultural work.';
+$pageDescription = 'Selected work from Whole Lot Media across brand strategy, growth, communications, research, digital experiences and cultural work.';
 $pagePath = '/work';
 ?>
 <!doctype html>

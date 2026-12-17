@@ -1,5 +1,5 @@
 /**
- * The Whole Lot — Motion & Interaction System
+ * Whole Lot Media — Motion & Interaction System
  * Pure Vanilla JavaScript
  */
 
@@ -22,6 +22,7 @@
     initFoundersLabAnimation();
     initContactForm();
     initReadingProgress();
+    initReflectionsArchive();
   });
 
   /* --------------------------------------------------------------------------
@@ -442,6 +443,58 @@
       const progress = (window.scrollY / docHeight) * 100;
       progressBar.style.width = `${Math.min(100, Math.max(0, progress))}%`;
     }, { passive: true });
+  }
+
+  /* --------------------------------------------------------------------------
+     11. Reflections Category Filter & Newsletter Form
+     -------------------------------------------------------------------------- */
+  function initReflectionsArchive() {
+    const filterButtons = document.querySelectorAll('.reflections-filter-bar .filter-btn');
+    const cards = document.querySelectorAll('#reflections-grid .reflection-card');
+    const emptyNotice = document.querySelector('#reflections-filter-empty');
+
+    if (filterButtons.length && cards.length) {
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const selected = btn.getAttribute('data-filter') || btn.textContent.trim();
+
+          filterButtons.forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-pressed', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-pressed', 'true');
+
+          let visibleCount = 0;
+          cards.forEach(card => {
+            const cat = card.getAttribute('data-category') || '';
+            const match = selected === 'All Notes' || cat.toLowerCase() === selected.toLowerCase();
+            card.style.display = match ? '' : 'none';
+            if (match) {
+              visibleCount++;
+              card.classList.add('is-revealed');
+            }
+          });
+
+          if (emptyNotice) {
+            emptyNotice.hidden = visibleCount > 0;
+          }
+        });
+      });
+    }
+
+    const newsletterForm = document.querySelector('#newsletter-form');
+    const newsletterStatus = document.querySelector('#newsletter-status');
+    if (newsletterForm && newsletterStatus) {
+      newsletterForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const emailInput = newsletterForm.querySelector('input[type="email"]');
+        if (!emailInput || !emailInput.value.trim()) return;
+        newsletterStatus.textContent = 'Thank you — you’re on the dispatch list for upcoming reflections.';
+        newsletterStatus.hidden = false;
+        newsletterForm.reset();
+      });
+    }
   }
 
 })();

@@ -1,6 +1,6 @@
 <?php
 /**
- * The Whole Lot — Environment & Email Configuration
+ * Whole Lot Media — Environment & Email Configuration
  * Store sensitive credentials outside public access or configure here.
  */
 
@@ -14,7 +14,7 @@ return [
     'username' => 'hello@thewholelotmedia.com',
     'password' => '', // Hostinger email password
     'from_email' => 'hello@thewholelotmedia.com',
-    'from_name' => 'The Whole Lot Website',
+    'from_name' => 'Whole Lot Media Website',
     'to_email' => 'hello@thewholelotmedia.com',
   ],
 

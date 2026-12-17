@@ -1,7 +1,7 @@
 <?php
 $page = 'contact';
 $pageTitle = 'Contact';
-$pageDescription = 'Start a conversation with The Whole Lot about strategy, research, marketing, communications, Ground Signal or The Founders Lab.';
+$pageDescription = 'Start a conversation with Whole Lot Media about strategy, research, marketing, communications, Ground Signal or The Founders Lab.';
 $pagePath = '/contact';
 
 $status = $_GET['status'] ?? '';
@@ -135,7 +135,7 @@ $initialType = $_GET['type'] ?? 'Start a Project';
           </div>
 
           <p class="muted" style="font-size: 0.75rem; margin-top: 12px; line-height: 1.4;">
-            Your message will be sent directly to The Whole Lot. We respect your confidentiality and respond promptly.
+            Your message will be sent directly to Whole Lot Media. We respect your confidentiality and respond promptly.
           </p>
         </form>
       </div>

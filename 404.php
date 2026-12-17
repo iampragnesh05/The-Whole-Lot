@@ -17,7 +17,7 @@ $pagePath = '/404';
   <section class="section" style="padding: clamp(100px, 14vw, 180px) 0;">
     <div class="container-narrow" style="text-align: center;">
       <span class="eyebrow" style="margin-bottom: 16px;">404 · ERROR</span>
-      <h1 class="display" style="font-size: clamp(3rem, 7vw, 6rem); margin-bottom: 24px;">
+      <h1 class="display hero-404">
         LOOKED CLOSER.<br>
         <span class="pink">FOUND NOTHING HERE.</span>
       </h1>

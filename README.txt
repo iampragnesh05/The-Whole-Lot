@@ -1,4 +1,4 @@
-THE WHOLE LOT — HOSTINGER PRODUCTION PACKAGE
+WHOLE LOT MEDIA — HOSTINGER PRODUCTION PACKAGE
 
 UPLOAD
 1. Buy/activate Hostinger Web Hosting and connect thewholelotmedia.com.
